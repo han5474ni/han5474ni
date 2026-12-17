@@ -13,10 +13,3 @@
 
 <div align="center">
 
-☾ ⋆⁺₊✧　♡　✧₊⁺⋆ ☽
-
-*Somewhere between moonlight and stardust.*
-
-✧　⋆　☾　⋆　✧　⋆　☾
-
-</div>
